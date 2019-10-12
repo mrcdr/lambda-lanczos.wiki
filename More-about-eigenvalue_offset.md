@@ -17,4 +17,4 @@ the calculation have been performed 12 digits of precision.
 
 ## Conclusion
 The `eigenvalue_offset` should be set AS SMALL AS POSSIBLE for precise calculation.
-If you faced a problem that desired precision isn't achieved, the `eigenvalue_offset` might be causing trouble.
+If you faced a problem that desired precision weren't achieved, the `eigenvalue_offset` might be causing trouble.
