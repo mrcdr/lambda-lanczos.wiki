@@ -13,7 +13,7 @@ the eigenvalue as `1000001.23456789` *mathematically*. But *numerically*,
 the lower digits are ignored due to the limitation of floating-point representation.
 So the calculated eigenvalue will be something like `1000001.23456` in 12 digits of precision case.
 Finally we get the re-shifted result as `1.23456`, having only 6 digits precision even though
-the calculation have been performed 12 digits of precision.
+the calculation have been performed with 12 digits of precision.
 
 ## Conclusion
 The `eigenvalue_offset` should be set AS SMALL AS POSSIBLE for precise calculation.
