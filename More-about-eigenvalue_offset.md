@@ -2,7 +2,7 @@
 ## Large offset works fine?
 As mentioned [here](https://github.com/mrcdr/lambda-lanczos#what-is-eigenvalue_offset),
 the variable `eigenvalue_offset` should be set properly.
-So someone might think use of very large `eigenvalue_offset` always works fine and
+Someone might think use of very large `eigenvalue_offset` always works fine and
 Gershgorin theorem calculation is not necessary.
 This is *mathematically* correct but *numerically* wrong.
 
