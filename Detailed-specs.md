@@ -1,4 +1,3 @@
-# Detailed specs
 ## Details of `LambdaLanzcos` class
 ### Constructors
 1. `LambdaLanczos<T>(function<void (const vector<T>& in, vector<T>& out)> mv_mul, int matrix_size)`
