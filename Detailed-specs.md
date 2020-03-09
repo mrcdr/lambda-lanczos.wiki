@@ -1,10 +1,12 @@
 ## Details of `LambdaLanzcos` class
-### Constructors
-1. `LambdaLanczos<T>(function<void (const vector<T>& in, vector<T>& out)> mv_mul, int matrix_size)`
-2. `LambdaLanczos<T>(function<void (const vector<T>& in, vector<T>& out)> mv_mul, int matrix_size, bool find_maximum)`
+### Constructor
+`LambdaLanczos<T>(function<void (const vector<T>& in, vector<T>& out)> mv_mul, int matrix_size, bool find_maximum=false)`
 
-The first one is equivalent to `LambdaLanczos<T>(mv_mul, matrix_size, false)`, means to calculate the smallest eigenvalue.
-The type `T` should be `double`, `complex<double>`, `float`, `complex<float>`, `long double` or `complex<long double>`.
+The type `T` should be `float`, `double`, `long double` or their complex ones (e.g. `complex<double>`).
+- `mv_mul` is the matrix-vector multiplication routine, which multiplies the input vector `in` by your matrix and stores the result into the output vector `out`. You can assume the output vector `out` is initialized with zeros before calling the `mv_mul`.
+- `matrix_size` is the size of your matrix i.e. if your matrix is n by n, `matrix_size` should be n.
+- `find_maximum` is the flag to specify which of the minimum or maximum eigenvalue to be calculated. By default `find_maximum=false` so the library will calculates the minimum one.
+
 
 ### Member variables
 In the following description, `real_t<T>` means the real counterpart of `T`,
